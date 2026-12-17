@@ -2,7 +2,7 @@
 
 PowerShell scripts that report on identity and access in a Microsoft Entra ID tenant: account status, department, group membership and administrative roles. Built to support access audits.
 
-**Status:** In progress
+**Status:** Completed
 
 ## What it will do
 - Connect to Microsoft Graph with read-only permissions
@@ -14,10 +14,10 @@ PowerShell scripts that report on identity and access in a Microsoft Entra ID te
 - [x] Installed the Microsoft Graph PowerShell modules
 - [x] Connected to my Entra tenant with read-only permissions
 - [x] Listed users with a first one-line query
-- [ ] Built the full report script
-- [ ] Exported the CSV report and summary
-- [ ] Added sample data and example reports (with personal details removed)
-- [ ] Documented how to run it
+- [x] Built the full report script
+- [x] Exported the CSV report and summary
+- [x] Added sample data and example reports (with personal details removed)
+- [x] Documented how to run it
 
 ## Folder layout
 | Folder | Contents |
