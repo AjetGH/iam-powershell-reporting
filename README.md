@@ -11,9 +11,9 @@ PowerShell scripts that report on identity and access in a Microsoft Entra ID te
 - Produce a short summary with audit flags (for example, disabled accounts that still have group access)
 
 ## Plan and progress
-- [ ] Installed the Microsoft Graph PowerShell modules
-- [ ] Connected to my Entra tenant with read-only permissions
-- [ ] Listed users with a first one-line query
+- [x] Installed the Microsoft Graph PowerShell modules
+- [x] Connected to my Entra tenant with read-only permissions
+- [x] Listed users with a first one-line query
 - [ ] Built the full report script
 - [ ] Exported the CSV report and summary
 - [ ] Added sample data and example reports (with personal details removed)
