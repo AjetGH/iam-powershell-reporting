@@ -1,0 +1,6 @@
+"DisplayName","UserPrincipalName","AccountEnabled","Department","JobTitle","UserType","Groups","AdminRoles"
+"Ada Obi","aobi@contoso.onmicrosoft.com","True","Finance","Accountant","Member","GRP-Finance",""
+"Femi Ade","fade@contoso.onmicrosoft.com","False","IT","Support Analyst","Member","",""
+"Lab Admin","labadmin@contoso.onmicrosoft.com","True",,,"Member","","Global Administrator"
+"Subscription Owner","owner@contoso.onmicrosoft.com","True",,,"Member","","Global Administrator"
+"Tobi Bello","tbello@contoso.onmicrosoft.com","True","Finance","Analyst","Member","GRP-Finance",""
