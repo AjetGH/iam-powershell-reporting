@@ -31,6 +31,10 @@ PowerShell scripts that report on identity and access in a Microsoft Entra ID te
 - Microsoft Graph PowerShell modules (Authentication, Users, Groups, Identity.DirectoryManagement)
 - An Entra ID tenant and an admin account that can consent to read-only permissions
 
+## Example findings
+The audit flags in the example report are expected for this tenant:
+- Lab Admin and Subscription Owner have no group membership and no department. They are administrative accounts, not department staff, so I treated these as false positives. In a real tenant I would confirm that admin accounts are tracked separately and reviewed more often.
+- No disabled account still has group access, which confirms the leaver process worked.
 ## Troubleshooting log
 (add each problem and how I fixed it)
 
